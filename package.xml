@@ -3,7 +3,7 @@
 <package format="3">
   <name>topic_watchdog</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>ROS 2 topic communication watchdog.</description>
   <maintainer email="s25c1002xk@chibatech.ac.jp">kanato</maintainer>
   <license>BSD-3-Clause</license>
 
